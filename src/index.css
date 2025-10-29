@@ -1,0 +1,89 @@
+/* Import Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Urbanist:wght@300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+  @layer base {
+    :root {
+      --background: 210 33% 9%;
+      --foreground: 210 40% 98%;
+
+      --card: 210 35% 11%;
+      --card-foreground: 210 40% 98%;
+
+      --popover: 210 35% 11%;
+      --popover-foreground: 210 40% 98%;
+
+      --primary: 180 100% 50%;
+      --primary-foreground: 210 40% 98%;
+
+      --secondary: 217 91% 60%;
+      --secondary-foreground: 210 40% 98%;
+
+      --muted: 210 30% 17%;
+      --muted-foreground: 210 20% 60%;
+
+      --accent: 270 76% 53%;
+      --accent-foreground: 210 40% 98%;
+
+      --destructive: 359 69% 66%;
+      --destructive-foreground: 210 40% 98%;
+
+      --border: 210 30% 20%;
+      --input: 210 30% 20%;
+      --ring: 180 100% 50%;
+
+      --radius: 0.5rem;
+    }
+
+    .light {
+      --background: 0 0% 100%;
+      --foreground: 210 33% 9%;
+
+      --card: 0 0% 100%;
+      --card-foreground: 210 33% 9%;
+
+      --popover: 0 0% 100%;
+      --popover-foreground: 210 33% 9%;
+
+      --primary: 180 100% 40%;
+      --primary-foreground: 0 0% 100%;
+
+      --secondary: 217 91% 60%;
+      --secondary-foreground: 0 0% 100%;
+
+      --muted: 210 20% 92%;
+      --muted-foreground: 210 20% 40%;
+
+      --accent: 270 76% 53%;
+      --accent-foreground: 0 0% 100%;
+
+      --destructive: 359 69% 66%;
+      --destructive-foreground: 0 0% 100%;
+
+      --border: 210 20% 85%;
+      --input: 210 20% 85%;
+      --ring: 180 100% 40%;
+    }
+  }
+
+  @layer base {
+    * {
+      @apply border-border;
+    }
+    body {
+      @apply bg-background-dark text-text-primary-dark font-body;
+    }
+    h1, h2, h3, h4, h5, h6 {
+      @apply font-display;
+    }
+  }
+  
+  /* Custom styles */
+  .shadow-glow {
+    box-shadow: 0 0 15px rgba(0, 255, 255, 0.5);
+  }
